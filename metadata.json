@@ -1,0 +1,6 @@
+{
+  "name": "김다희 — 영상 포트폴리오",
+  "description": "연출, 기획, 편집 작업을 담은 김다희의 모노크롬 영상 포트폴리오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
